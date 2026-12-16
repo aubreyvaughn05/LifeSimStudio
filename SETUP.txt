@@ -1,0 +1,9 @@
+Replace the missing media with your own actual files:
+trailer.mp4
+images/dorm-gameplay.png
+images/library-gameplay.png
+images/cafe-gameplay.png
+images/editor.png
+downloads/LifeSim-Linux.zip
+documentation/index.html (and all generated documentation dependencies)
+Verify executable name and build instructions on the target machine. Review the postmortem and architecture for accuracy. Publish only approved materials. Open index.html locally or run python3 -m http.server 8000. For GitHub Pages upload contents to repository root and enable Pages from main / root. Verify public URL in incognito.

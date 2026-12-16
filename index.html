@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Life Simulation Engine | Aubrey Vaughn</title>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <strong>Life Simulation</strong> |
+            <a href="#engine">Engine</a> |
+            <a href="#download">Download</a> |
+            <a href="#postmortem">Postmortem</a>
+        </nav>
+
+        <h1>Life Simulation Engine</h1>
+        <h2>Survive Senior Year</h2>
+
+        <p>
+            A D game engine for making life
+            simulation games by Aubrey Vaughn.
+        </p>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <!-- game video -->
+        <section id="trailer">
+
+            <h2>01 / Watch the Demo</h2>
+
+            <video width="800" controls preload="metadata">
+                <source src="trailer.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <p>Game trailer and engine walkthrough</p>
+
+        </section>
+
+        <hr>
+
+        <!-- Game Overview -->
+        <section id="game">
+
+            <h2>02 / Game Screenshots</h2>
+
+            <h3>Images of the Example Game and Scene Editor</h3>
+
+            <figure>
+                <img
+                    src="images/dorm-gameplay.png"
+                    alt="Dorm gameplay screenshot"
+                    width="600"
+                >
+            </figure>
+
+            <figure>
+                <img
+                    src="images/library-gameplay.png"
+                    alt="Library gameplay screenshot"
+                    width="600"
+                >
+            </figure>
+
+            <figure>
+                <img
+                    src="images/cafe-gameplay.png"
+                    alt="Café gameplay screenshot"
+                    width="600"
+                >
+            </figure>
+
+        </section>
+
+        <hr>
+
+        <!-- engine architecture -->
+        <section id="engine">
+
+            <h2>03 / Inside the Engine</h2>
+
+            <h3>System Architecture</h3>
+
+            <img
+                src="images/architecture.jpeg"
+                alt="Architecture showing authoring tools,
+                     external data, engine systems and SDL3"
+                width="800"
+            >
+
+        </section>
+
+        <hr>
+
+        <!-- Download and Documentation -->
+        <section id="download">
+
+            <h2>04 / Download &amp; Documentation</h2>
+
+            <ul>
+                <li>
+                    <a href="downloads/LifeSim-Linux.zip">
+                        Download Linux Build
+                    </a>
+                </li>
+
+                <li>
+                    <a href="documentation/index.html">
+                        Engine Documentation
+                    </a>
+                </li>
+            </ul>
+
+            <h3>Build from Source</h3>
+
+            <p>
+                Requires a D compiler, DUB and SDL3.
+                From the Engine directory:
+            </p>
+
+            <pre><code>dub build --build=release</code></pre>
+
+            <h3>Run on Yale Linux</h3>
+
+            <pre><code>SDL_VIDEODRIVER=x11 SDL_RENDER_DRIVER=software \
+SDL_OPENGL_LIBRARY=/nonexistent/libGL.so ./lifesim</code></pre>
+
+            <p>
+                Keep the assets directory and resources.json
+                alongside the executable and run from that
+                directory.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Project Postmortem -->
+        <section id="postmortem">
+
+            <h2>05 / Postmortem</h2>
+
+            <p>
+                My goal was to create a reusable engine that
+                could support a college life simulation while
+                keeping game content separate from engine logic.
+                The component system, scene loader and runtime
+                scripting made it possible to create three
+                distinct environments that share the same player
+                state. The visual editor made changing interaction
+                zones and scene layouts more approachable.
+            </p>
+
+            <p>
+                With eight additional weeks, I would improve
+                collision detection, sprite alignment and the
+                scripting language. I would also move more
+                game-specific behavior into external configuration,
+                expand the editor with live previews and script
+                editing, and add automated tests for scene loading,
+                resource management and activity execution.
+            </p>
+
+            <p>
+                For the game itself, I would introduce more
+                characters, random events and customization,
+                then use playtesting to balance the graduation
+                requirements and activity costs. I would also
+                improve cross-platform packaging and accessibility.
+            </p>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>
+            LifeSim Studio · Aubrey Vaughn · Yale University · 2026
+        </p>
+    </footer>
+
+</body>
+
+</html>
