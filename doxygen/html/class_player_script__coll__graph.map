@@ -1,0 +1,8 @@
+<map id="PlayerScript" name="PlayerScript">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,102,98,128"/>
+<area shape="rect" id="Node000002" href="$class_component.html" title=" " alt="" coords="51,5,140,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,42,73,56,57,103,52,100,68,54,75,46"/>
+<area shape="rect" id="Node000003" href="$class_game_object.html" title=" " alt="" coords="139,102,233,128"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="88,44,88,62,93,77,114,94,141,107,136,107,111,99,89,79,83,63,85,49"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="184,85,181,71,173,57,158,43,140,33,140,28,161,38,178,53,186,69,189,87"/>
+</map>

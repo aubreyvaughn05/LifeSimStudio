@@ -1,0 +1,18 @@
+<map id="GameApplication" name="GameApplication">
+<area shape="rect" id="Node000001" title=" " alt="" coords="216,300,336,326"/>
+<area shape="rect" id="Node000002" href="$class_resource_manager.html" title=" " alt="" coords="5,5,133,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="49,46,31,84,27,105,30,127,48,176,70,213,98,243,141,274,177,292,218,305,212,305,175,297,138,279,95,247,65,216,44,179,24,128,22,105,26,82,50,41"/>
+<area shape="rect" id="Node000007" href="$class_scene_loader.html" title=" " alt="" coords="122,102,219,128"/>
+<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="93,39,160,100,155,102,92,44"/>
+<area shape="rect" id="Node000003" href="$class_scene.html" title=" " alt="" coords="342,102,401,128"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="362,141,297,278,284,302,280,298,292,275,357,143"/>
+<area shape="rect" id="Node000004" href="$class_game_object.html" title=" " alt="" coords="338,5,432,31"/>
+<area shape="poly" id="edge9_Node000001_Node000004" title=" " alt="" coords="346,41,316,68,301,85,290,103,280,130,273,157,268,214,271,264,276,301,271,298,266,265,263,214,268,157,275,128,285,101,297,81,313,64,351,38"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="357,40,349,56,348,67,350,79,363,102,358,101,345,81,342,67,345,54,354,44"/>
+<area shape="rect" id="Node000005" href="$class_component.html" title=" " alt="" coords="425,102,513,128"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="399,42,424,76,453,102,447,101,420,80,398,48"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="474,86,473,71,468,56,452,41,433,31,432,26,455,37,473,54,479,70,478,88"/>
+<area shape="rect" id="Node000006" href="$class_script_engine.html" title=" " alt="" coords="537,102,633,128"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="577,141,561,175,539,212,510,249,474,279,450,289,415,297,337,309,336,303,414,292,448,284,472,274,506,245,535,209,557,173,572,144"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="161,140,154,173,148,207,150,243,156,260,164,275,187,294,218,307,213,307,184,299,160,278,151,262,145,244,143,207,148,172,158,144"/>
+</map>

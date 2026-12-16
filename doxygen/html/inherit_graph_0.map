@@ -1,0 +1,17 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$class_component.html" title=" " alt="" coords="5,153,94,179"/>
+<area shape="rect" id="Node000001" href="$class_animation_component.html" title=" " alt="" coords="143,5,290,31"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="62,138,93,88,115,62,140,40,162,30,159,34,143,44,119,66,97,91,66,141"/>
+<area shape="rect" id="Node000002" href="$class_interaction_component.html" title=" " alt="" coords="142,55,291,80"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="72,141,104,114,140,89,167,79,163,83,143,94,107,118,77,144"/>
+<area shape="rect" id="Node000003" href="$class_player_script.html" title=" " alt="" coords="170,104,262,130"/>
+<area shape="poly" id="edge3_Node000000_Node000003" title=" " alt="" coords="107,147,172,128,169,132,110,151"/>
+<area shape="rect" id="Node000004" href="$class_sprite_component.html" title=" " alt="" coords="155,153,278,179"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="108,164,157,165,153,168,110,169"/>
+<area shape="rect" id="Node000005" href="$class_stat_component.html" title=" " alt="" coords="160,203,272,228"/>
+<area shape="poly" id="edge5_Node000000_Node000005" title=" " alt="" coords="108,181,173,201,168,203,109,186"/>
+<area shape="rect" id="Node000006" href="$class_time_component.html" title=" " alt="" coords="158,252,275,278"/>
+<area shape="poly" id="edge6_Node000000_Node000006" title=" " alt="" coords="75,187,107,214,143,239,168,251,163,252,140,243,104,218,74,193"/>
+<area shape="rect" id="Node000007" href="$class_transform_component.html" title=" " alt="" coords="143,301,290,327"/>
+<area shape="poly" id="edge7_Node000000_Node000007" title=" " alt="" coords="65,190,97,241,119,266,143,288,163,301,158,301,140,292,115,270,93,244,63,195"/>
+</map>

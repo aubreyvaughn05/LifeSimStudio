@@ -1,0 +1,8 @@
+<map id="TimeComponent" name="TimeComponent">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,102,123,128"/>
+<area shape="rect" id="Node000002" href="$class_component.html" title=" " alt="" coords="64,5,152,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,42,85,56,69,103,64,100,80,54,88,46"/>
+<area shape="rect" id="Node000003" href="$class_game_object.html" title=" " alt="" coords="158,102,252,128"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="100,44,101,62,106,77,116,87,129,96,160,109,155,109,127,101,113,92,101,79,96,63,98,48"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="200,86,195,71,186,57,170,43,153,34,153,29,173,39,190,53,200,69,205,88"/>
+</map>
